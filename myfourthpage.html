@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+  <a href="#maincontent" class="skip">Skip to Main Content</a>
+
+  <header>
+    <h1>My Photo Gallery</h1>
+  </header>
+
+  <main id="maincontent">
+    <div class="gallery">
+      <img src="images/anh1.jpg" alt="Photo 1"
+           onmouseover="highlight(this)"
+           onmouseout="unhighlight(this)">
+      <img src="images/anh7.jpg" alt="Photo 2"
+           onmouseover="highlight(this)"
+           onmouseout="unhighlight(this)">
+      <img src="images/anh3.jpg" alt="Photo 3"
+           onmouseover="highlight(this)"
+           onmouseout="unhighlight(this)">
+      <img src="images/anh6.jpg" alt="Photo 4"
+           onmouseover="highlight(this)"
+           onmouseout="unhighlight(this)">
+      <img src="images/anh7.jpg" alt="Photo 5"
+           onmouseover="highlight(this)"
+           onmouseout="unhighlight(this)">
+    </div>
+  </main>
+
+  <script src="script1.js"></script>
+</body>
+</html>
